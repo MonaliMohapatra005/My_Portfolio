@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+server/.env
+
+client/.env
+
+
+client/public
+
+# Build files
+build/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# React cache
+coverage/
+
+# MongoDB local dump (if any)
+*.dump

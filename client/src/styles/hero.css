@@ -1,0 +1,113 @@
+.hero {
+  padding: 26px 0 8px;
+}
+
+.heroInner {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 28px;
+}
+
+.heroKicker {
+  margin: 0 0 12px;
+  color: rgba(229, 231, 235, 0.85);
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.heroTitle {
+  margin: 0;
+  font-size: clamp(30px, 3.6vw, 54px);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+.heroName {
+  color: #60a5fa;
+}
+
+.heroSubtitle {
+  margin: 14px 0 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(229, 231, 235, 0.86);
+  max-width: 54ch;
+}
+
+.heroButtons {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  border-radius: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+
+.btnPrimary {
+  background: #60a5fa;
+  color: #0b1220;
+}
+
+.btnPrimary:hover {
+  filter: brightness(0.95);
+}
+
+.btnSecondary {
+  background: transparent;
+  border-color: rgba(96, 165, 250, 0.35);
+  color: #e5e7eb;
+}
+
+.btnSecondary:hover {
+  background: rgba(96, 165, 250, 0.12);
+}
+
+.heroRight {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.profileCard {
+  width: min(320px, 90%);
+  aspect-ratio: 1/1;
+  border-radius: 28px;
+  background: radial-gradient(120% 120% at 30% 25%, rgba(96,165,250,0.35) 0%, rgba(96,165,250,0.08) 45%, rgba(0,0,0,0) 70%),
+              rgba(31,42,68,0.55);
+  border: 1px solid rgba(96,165,250,0.22);
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.35);
+}
+
+.profileImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 22px;
+  border: 1px solid rgba(229,231,235,0.14);
+}
+
+@media (max-width: 900px) {
+  .heroInner {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .heroRight {
+    justify-content: flex-start;
+  }
+}
+

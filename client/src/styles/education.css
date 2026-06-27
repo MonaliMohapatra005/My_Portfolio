@@ -1,0 +1,112 @@
+.education {
+  padding: 26px 0;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 18px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: rgba(96, 165, 250, 0.35);
+}
+
+.timelineItem {
+  position: relative;
+  display: flex;
+  gap: 14px;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 18px;
+  border: 1px solid rgba(96, 165, 250, 0.22);
+  background: rgba(31, 42, 68, 0.55);
+}
+
+.timelineDot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #60a5fa;
+  box-shadow: 0 0 0 6px rgba(96, 165, 250, 0.12);
+  margin-left: -2px;
+  flex: 0 0 16px;
+  margin-top: 6px;
+}
+
+.timelineContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.timelineTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: baseline;
+}
+
+.timelineTitle {
+  margin: 0;
+  font-size: 18px;
+}
+
+.timelineDate {
+  font-size: 13px;
+  opacity: 0.9;
+  white-space: nowrap;
+}
+
+.timelineDegree {
+  margin-top: 8px;
+  font-weight: 700;
+  opacity: 0.95;
+}
+
+.timelineDesc {
+  margin: 10px 0 0;
+  opacity: 0.86;
+  line-height: 1.65;
+}
+
+.timelineBadges {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  background: rgba(96, 165, 250, 0.08);
+}
+
+@media (max-width: 600px) {
+  .timeline {
+    padding-left: 10px;
+  }
+
+  .timeline::before {
+    left: 6px;
+  }
+
+  .timelineItem {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .timelineTop {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+

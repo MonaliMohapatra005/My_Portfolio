@@ -1,0 +1,10 @@
+import { Router } from "express";
+import { createContactMessage } from "../controllers/contact.controller.js";
+
+const router = Router();
+
+// POST only
+router.post("/", createContactMessage);
+
+export default router;
+

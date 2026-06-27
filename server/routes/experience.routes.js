@@ -1,0 +1,17 @@
+import { Router } from "express";
+import {
+  getExperiences,
+  createExperience,
+  updateExperience,
+  deleteExperience
+} from "../controllers/experience.controller.js";
+
+const router = Router();
+
+router.get("/", getExperiences);
+router.post("/", createExperience);
+router.put("/:id", updateExperience);
+router.delete("/:id", deleteExperience);
+
+export default router;
+

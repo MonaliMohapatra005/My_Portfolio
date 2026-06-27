@@ -1,0 +1,89 @@
+.about {
+  padding: 24px 0;
+}
+
+.aboutInner {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.aboutTop {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 18px;
+  align-items: center;
+}
+
+.aboutProfile {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.aboutImg {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 26px;
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  background: rgba(31, 42, 68, 0.65);
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.35);
+}
+
+.aboutTitle {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+.aboutText {
+  margin: 0;
+  color: rgba(229, 231, 235, 0.86);
+  line-height: 1.7;
+  max-width: 70ch;
+}
+
+.aboutCards {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px;
+}
+
+.card {
+  grid-column: span 6;
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(96, 165, 250, 0.22);
+  background: rgba(31, 42, 68, 0.55);
+}
+
+.cardWide {
+  grid-column: span 12;
+}
+
+.cardTitle {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: #e5e7eb;
+}
+
+.cardText {
+  margin: 0;
+  color: rgba(229, 231, 235, 0.86);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .aboutTop {
+    grid-template-columns: 1fr;
+  }
+
+  .aboutImg {
+    width: 200px;
+    height: 200px;
+  }
+
+  .card {
+    grid-column: span 12;
+  }
+}
+

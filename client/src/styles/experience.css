@@ -1,0 +1,47 @@
+.experience {
+  padding: 26px 0;
+}
+
+.experienceGrid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px;
+}
+
+.expCard {
+  grid-column: span 6;
+  padding: 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(96, 165, 250, 0.22);
+  background: rgba(31, 42, 68, 0.55);
+}
+
+.expCompany {
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.expRole {
+  margin-top: 8px;
+  font-weight: 700;
+  opacity: 0.95;
+}
+
+.expDuration {
+  margin-top: 6px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.expDesc {
+  margin: 12px 0 0;
+  opacity: 0.86;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .expCard {
+    grid-column: span 12;
+  }
+}
+
